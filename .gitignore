@@ -1,0 +1,10 @@
+__pycache__/
+.idea/
+*.pyc
+data/
+build/
+*.parquet
+*.csv
+*.log
+*.docx
+*.pdf
